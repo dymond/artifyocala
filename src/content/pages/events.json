@@ -130,6 +130,12 @@
           "evtDate": "2026-12-06T18:06:03.096Z",
           "evtHref": "https://www.facebook.com/share/1E9QwgJGHo/",
           "evtExpiresAt": "2026-12-31T18:06:10.416Z"
+        },
+        {
+          "evtImage": "/images/927648184_1474539348215742_1643657360627200658_n.jpg",
+          "evtDate": "2026-12-06T20:20:52.655Z",
+          "evtHref": "https://www.facebook.com/share/1A4rwZeocx/",
+          "evtExpiresAt": "2026-12-31T20:19:55.093Z"
         }
       ],
       "_template": "eventsGallery"
