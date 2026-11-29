@@ -123,6 +123,12 @@
           "evtDate": "2027-03-13T18:26:13.006Z",
           "evtHref": "https://www.facebook.com/share/19sJMtjBjA/",
           "evtExpiresAt": "2027-03-14T17:26:26.610Z"
+        },
+        {
+          "evtImage": "/images/911225955_122154826737016024_1096599508089875542_n.jpg",
+          "evtDate": "2026-12-06T18:06:03.096Z",
+          "evtHref": "https://www.facebook.com/share/1E9QwgJGHo/",
+          "evtExpiresAt": "2026-12-31T18:06:10.416Z"
         }
       ],
       "_template": "eventsGallery"
