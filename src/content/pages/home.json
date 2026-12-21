@@ -62,7 +62,7 @@
         },
         {
           "habsLabel": "Apply for membership",
-          "habsHref": "https://fill.boloforms.com/signature/4a7f6985-f626-41ba-8ab2-50b7f6a4ed5c?p=view",
+          "habsHref": "https://portal.artifyocala.org/apply/membership",
           "habsExternal": true,
           "habsTone": "surge"
         }
@@ -252,7 +252,7 @@
           "hmgCardImage": "/images/program-storytelling-knights-volunteer-card.jpg",
           "hmgCardImageAlt": "",
           "hmgCardButtonLabel": "Volunteer",
-          "hmgCardButtonHref": "https://www.zeffy.com/en-US/ticketing/a97a54c8-3f9c-414e-89c9-08ccd79e57d8",
+          "hmgCardButtonHref": "https://portal.artifyocala.org/apply/volunteer",
           "hmgCardExternal": true
         }
       ],
