@@ -96,7 +96,7 @@
       "eqCatLines": [
         "Laptops",
         "Desktops",
-        "3D printer",
+        "Additional 3D printers",
         "Filament: PLA",
         "Build plate scraper",
         "Tweezers",
@@ -111,7 +111,7 @@
       "eqCatId": "laser",
       "eqCatTitle": "Laser engraving / cutting",
       "eqCatLines": [
-        "CO2 laser cutting machine",
+        "Additional CO2 laser cutter",
         "Industrial water chiller unit",
         "Exhaust fan / fume extractor",
         "Laser software",
