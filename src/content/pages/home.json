@@ -32,17 +32,11 @@
           "hhbHref": "/events",
           "hhbExternal": false,
           "hhbTone": "primary"
-        },
-        {
-          "hhbLabel": "VOCAL Mural Project INFO",
-          "hhbHref": "https://docs.google.com/forms/d/e/1FAIpQLScqjaUEMqZPsCi5FdHmcqusmmHGh4M5uWqNyZL1R6Tub364BQ/viewform",
-          "hhbExternal": true,
-          "hhbTone": "primary"
         }
       ],
       "hhfAsideBadge": "Now open for members",
       "hhfAsideTitle": "Marion County Maker Collective",
-      "hhfAsideDescription": "Community makerspace launching January 2026 — tools, classes, and collaboration in Ocala.",
+      "hhfAsideDescription": "Community makerspace, open since January 2026: tools, classes, and collaboration in Ocala.",
       "hhfAsideMeetupsLabel": "Free Meetups",
       "hhfAsideMeetupsHref": "/#meetups",
       "hhfAsideMeetupsExternal": false,
@@ -159,7 +153,7 @@
           "hpiCardTiltBaseZ": "1",
           "hpiCardButtons": [
             {
-              "hpcbLabel": "Sign up",
+              "hpcbLabel": "Get updates",
               "hpcbHref": "https://www.zeffy.com/ticketing/30685666-0bc4-4a2b-8d0f-85f994415c67",
               "hpcbExternal": true,
               "hpcbTone": "surge"
@@ -198,9 +192,9 @@
       "_template": "homeProgramsIntro"
     },
     {
-      "hmuEyebrow": "Every Wednesday",
+      "hmuEyebrow": "Last Wednesday",
       "hmuHeading": "Maker meetups",
-      "hmuLedeHtml": "In person on the <strong>every Wednesday</strong> of each month, <strong>6pm–8pm</strong>, at the Marion County Maker Collective, <strong>3650 NE 25th Street (1A)</strong>. Bring a project, share what you are making, and collaborate.",
+      "hmuLedeHtml": "<strong>Open House Maker Meetup</strong>: free and open to everyone on the <strong>last Wednesday</strong> of each month, <strong>6–8 PM</strong>, at the Marion County Maker Collective, <strong>3650 NE 25th St (1A)</strong>. Other Wednesdays are members-only skill-share and training nights.",
       "hmuImageLeft": "/images/PXL_20260311_233521534.jpg",
       "hmuImageLeftAlt": "Makers collaborating at a meetup",
       "hmuImageRight": "/images/7b40c929-c7f6-4a32-b284-b90519f7be95.jpg",
