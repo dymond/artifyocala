@@ -22,21 +22,9 @@
         },
         {
           "evtImage": "/images/adas.jpg",
-          "evtAlt": "Master Model Builders",
+          "evtAlt": "Model Maker Monday",
           "evtDate": "2026-12-28T23:00:00.000Z",
           "evtExpiresAt": "2026-12-29T05:00:00.000Z"
-        },
-        {
-          "evtImage": "/images/709588485_17882994849571907_6720083935054360070_n.jpg",
-          "evtAlt": "Maker Meetup",
-          "evtDate": "2027-01-06T23:00:00.000Z",
-          "evtExpiresAt": "2027-01-28T05:00:00.000Z"
-        },
-        {
-          "evtImage": "/images/772899242_122145379131016024_465739930380037901_n.jpg",
-          "evtAlt": "Working Title: A Writers' Workshop",
-          "evtDate": "2027-01-09T19:00:00.000Z",
-          "evtExpiresAt": "2027-01-10T05:00:00.000Z"
         },
         {
           "evtImage": "/images/886726641_122153588871016024_4876818148070125633_n.jpg",
@@ -53,9 +41,15 @@
         },
         {
           "evtImage": "/images/adas.jpg",
-          "evtAlt": "Master Model Builders",
+          "evtAlt": "Model Maker Monday",
           "evtDate": "2027-01-25T23:00:00.000Z",
           "evtExpiresAt": "2027-01-26T05:00:00.000Z"
+        },
+        {
+          "evtImage": "/images/709588485_17882994849571907_6720083935054360070_n.jpg",
+          "evtAlt": "Open House Maker Meetup",
+          "evtDate": "2027-01-27T23:00:00.000Z",
+          "evtExpiresAt": "2027-01-28T05:00:00.000Z"
         },
         {
           "evtImage": "/images/844219716_122151637023016024_8590662478141914992_n%20(1).jpg",
