@@ -27,6 +27,13 @@
           "evtExpiresAt": "2026-12-29T05:00:00.000Z"
         },
         {
+          "evtImage": "/images/886726641_122153588871016024_4876818148070125633_n.jpg",
+          "evtAlt": "Build a Bot",
+          "evtDate": "2027-01-09T15:32:49.070Z",
+          "evtHref": "https://www.facebook.com/share/1CUh8aR1TT/",
+          "evtExpiresAt": "2027-01-10T05:00:00.000Z"
+        },
+        {
           "evtImage": "/images/773093634_122145379479016024_1987030319807209225_n (1).jpg",
           "evtAlt": "Threaded Thursday",
           "evtDate": "2027-01-14T23:00:00.000Z",
@@ -77,6 +84,12 @@
           "evtDate": "2027-03-13T18:26:13.006Z",
           "evtHref": "https://www.facebook.com/share/19sJMtjBjA/",
           "evtExpiresAt": "2027-03-14T17:26:26.610Z"
+        },
+        {
+          "evtImage": "/images/mc2-january-2027-events-web.jpg",
+          "evtAlt": "January 2027 events at the Marion County Maker Collective: Studio & Gallery Tour Jan 2, 11 AM to 3 PM; Cosplay Casual Meetup Jan 2, 12 to 2 PM; members only Maker Meetups Jan 6, 13 and 20, 6 to 8 PM; Threaded Thursday Jan 14, 6 to 8 PM; Punk Rock DIY Jan 21, 6 to 8 PM; Model Maker Monday Jan 25, 6 to 8 PM; Open House Maker Meetup Jan 27, 6 to 8 PM, free and open to everyone; REFORGED: Scrap to Stage Session 3 Jan 30, 10 AM to 12 PM; Collage Collective: Artist Trading Cards with Deb Horvath Jan 31, 1 to 4 PM",
+          "evtDate": "2027-01-02T00:21:06.016Z",
+          "evtExpiresAt": "2027-02-02T00:21:38.693Z"
         }
       ],
       "_template": "eventsGallery"
