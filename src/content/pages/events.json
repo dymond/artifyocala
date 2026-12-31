@@ -79,10 +79,17 @@
           "evtExpiresAt": "2027-03-14T17:26:26.610Z"
         },
         {
-          "evtImage": "/images/mc2-january-2027-events-web.jpg",
-          "evtAlt": "January 2027 events at the Marion County Maker Collective: Studio & Gallery Tour Jan 2, 11 AM to 3 PM; Cosplay Casual Meetup Jan 2, 12 to 2 PM; members only Maker Meetups Jan 6, 13 and 20, 6 to 8 PM; Threaded Thursday Jan 14, 6 to 8 PM; Punk Rock DIY Jan 21, 6 to 8 PM; Model Maker Monday Jan 25, 6 to 8 PM; Open House Maker Meetup Jan 27, 6 to 8 PM, free and open to everyone; REFORGED: Scrap to Stage Session 3 Jan 30, 10 AM to 12 PM; Collage Collective: Artist Trading Cards with Deb Horvath Jan 31, 1 to 4 PM",
+          "evtImage": "/images/mc2-january-2027-events-web-v2.jpg",
+          "evtAlt": "January 2027 events at the Marion County Maker Collective: Studio & Gallery Tour Jan 2, 11 AM to 3 PM; Cosplay Casual Meetup Jan 2, 11 AM to 3 PM; members only Maker Meetups Jan 6, 13 and 20, 6 to 8 PM; Threaded Thursday Jan 14, 6 to 8 PM; Punk Rock DIY Jan 21, 6 to 8 PM; Model Maker Monday Jan 25, 6 to 8 PM; Open House Maker Meetup Jan 27, 6 to 8 PM, free and open to everyone; REFORGED: Scrap to Stage Session 3 Jan 30, 10 AM to 12 PM; Collage Collective: Artist Trading Cards with Deb Horvath Jan 31, 1 to 4 PM",
           "evtDate": "2027-01-02T00:21:06.016Z",
           "evtExpiresAt": "2027-02-02T00:21:38.693Z"
+        },
+        {
+          "evtImage": "/images/cosplay-casual-meetup-january-2-2027.jpg",
+          "evtAlt": "Cosplay Casual Meetup with the Ocala Cosplay Guild, Saturday, January 2, 11 AM to 3 PM, Marion County Maker Collective, 3650 NE 25th St, 1A, Ocala. Every first Saturday.",
+          "evtDate": "2027-01-02T17:13:40.548Z",
+          "evtHref": "https://www.facebook.com/events/1846106869936882/",
+          "evtExpiresAt": "2027-01-03T17:13:56.490Z"
         }
       ],
       "_template": "eventsGallery"
