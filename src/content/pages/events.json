@@ -33,15 +33,17 @@
           "evtExpiresAt": "2027-01-15T05:00:00.000Z"
         },
         {
-          "evtImage": "/images/adas.jpg",
-          "evtAlt": "Model Maker Monday",
+          "evtImage": "/images/mc2-model-maker-monday-2027.jpg",
+          "evtAlt": "Model Maker Monday, last Monday of each month, 6 to 8 PM, for brick artists and model builders, Marion County Maker Collective, 3650 NE 25th St, 1A, Ocala. Free and open to all.",
           "evtDate": "2027-01-25T23:00:00.000Z",
+          "evtHref": "https://www.facebook.com/events/2272769993644628/",
           "evtExpiresAt": "2027-01-26T05:00:00.000Z"
         },
         {
-          "evtImage": "/images/709588485_17882994849571907_6720083935054360070_n.jpg",
-          "evtAlt": "Open House Maker Meetup",
+          "evtImage": "/images/mc2-open-house-maker-meetup-2027.jpg",
+          "evtAlt": "Open House Maker Meetup, every last Wednesday, 6 to 8 PM, Marion County Maker Collective, 3650 NE 25th St, 1A, Ocala. Free and open to all.",
           "evtDate": "2027-01-27T23:00:00.000Z",
+          "evtHref": "https://www.facebook.com/events/1190846496865676/",
           "evtExpiresAt": "2027-01-28T05:00:00.000Z"
         },
         {
