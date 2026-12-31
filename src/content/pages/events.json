@@ -93,6 +93,13 @@
           "evtDate": "2027-01-02T17:13:40.548Z",
           "evtHref": "https://www.facebook.com/events/1846106869936882/",
           "evtExpiresAt": "2027-01-03T17:13:56.490Z"
+        },
+        {
+          "evtImage": "/images/mc2-punk-rock-diy-2027.jpg",
+          "evtAlt": "Punk Rock DIY, third Tuesday of every month, 6 to 8 PM, free to participate, at the Marion County Maker Collective, 3650 NE 25th St Unit 1A, Ocala. Next: January 19, 2027.",
+          "evtDate": "2027-01-19T19:22:51.816Z",
+          "evtHref": "https://www.facebook.com/events/1945504089958853/",
+          "evtExpiresAt": "2027-01-20T19:23:18.120Z"
         }
       ],
       "_template": "eventsGallery"
